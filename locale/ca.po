@@ -45,3 +45,7 @@ msgstr "Botigues a les que aquest producte estarà disponible."
 msgctxt "model:product.template-sale.shop,name:"
 msgid "Product - Shop"
 msgstr "Producte - Botiga"
+
+msgctxt "model:product.template-sale.shop,string:"
+msgid "Product Template - Sale Shop"
+msgstr "Producte - Botiga"
